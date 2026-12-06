@@ -1,0 +1,28 @@
+# Android / CodeAssist build output
+**/build/
+**/.gradle/
+.platform/
+.idea/
+*.apk
+*.aab
+*.dex
+*.class
+
+# Local machine configuration
+local.properties
+*.iml
+
+# Signing material and credentials
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+*secret*
+*credentials*
+
+# Local databases and runtime data
+*.db
+*.sqlite
+*.sqlite3

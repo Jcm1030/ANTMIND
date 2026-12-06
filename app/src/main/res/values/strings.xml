@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ANTMIND</string>
+    <string name="accessibility_service_description">ANTMIND performs only individual taps that you explicitly approve in the app.</string>
+    <string name="hello_world">Hello, World!</string>
+</resources>
